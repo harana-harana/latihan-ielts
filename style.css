@@ -68,7 +68,7 @@ p{margin:0 0 12px}
 .tahap{margin:0 0 30px}.tahap>h3{font-size:25px;margin-bottom:3px}.tahap>p{color:var(--mute);margin-bottom:12px}
 .mlist{border-top:1.5px solid var(--line)}
 .mrow{width:100%;text-align:left;background:none;border:0;border-bottom:1.5px solid var(--line);display:grid;grid-template-columns:52px 1fr 190px 130px;gap:16px;align-items:center;padding:14px 8px}.mrow:hover{background:var(--tint)}
-.mrow .no{font:800 27px/1 Archivo,sans-serif;font-stretch:80%;color:var(--pri2)}.mrow b{font-size:18px;line-height:1.3;display:block}.mrow small{color:var(--mute);font-size:15px}
+.mrow>.no{font:800 27px/1 Archivo,sans-serif;font-stretch:80%;color:var(--pri2)}.mrow b{font-size:18px;line-height:1.3;display:block}.mrow small{color:var(--mute);font-size:15px}
 .les{display:grid;grid-template-columns:270px minmax(0,1fr);gap:34px;align-items:start}
 .lnav{position:sticky;top:16px;display:grid;gap:2px}.lnav button{display:flex;gap:10px;align-items:start;text-align:left;background:none;border:0;border-left:4px solid var(--line);padding:9px 12px;min-height:44px;line-height:1.3}.lnav button.on{border-color:var(--pri2);background:var(--tint);font-weight:600}.lnav .ck{flex:none;width:20px;font-weight:700;color:var(--ok)}
 .isi{max-width:74ch}.isi>h3{font-size:clamp(25px,3.4vw,34px);margin-bottom:16px}.isi h4{font-size:19px;margin:18px 0 8px}
@@ -154,3 +154,6 @@ mark.slh{background:var(--nobg);color:inherit;border-bottom:2px solid var(--no);
 .form label.cen{display:flex;gap:10px;align-items:flex-start}.form label.cen input{width:22px;min-height:22px;height:22px;flex:none;margin:2px 0 0}.form label.cen small{display:block}
 div.bhs p{margin:0 0 8px}div.bhs p:last-child{margin:0}
 .esai+[data-aip]>.tip{margin-top:14px}.lnk+h4,[data-ai]+h4{margin-top:20px}
+
+@media(max-width:640px){.gbr{overflow-x:auto;-webkit-overflow-scrolling:touch}.gbr svg{width:580px;max-width:none!important}}
+#exam table.form:has(tr>:nth-child(4)){display:block;overflow-x:auto}#exam table.form:has(tr>:nth-child(4)) .isikan input{width:6.6em}
