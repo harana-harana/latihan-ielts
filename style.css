@@ -1,7 +1,7 @@
 /* Latihan IELTS · putih, biru kobalt, merah pos udara. Judul Archivo, isi Source Sans 3 */
-@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3.woff2) format("woff2");font-weight:200 900;font-display:swap}
-@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(source-sans-3.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(source-sans-3-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
 :root{color-scheme:light dark;
 --bg:light-dark(#fff,#0f1526);--card:light-dark(#fff,#161e33);--tint:light-dark(#eef3ff,#1b2645);--ink:light-dark(#14182b,#e9edf9);--mute:light-dark(#525a76,#a7b0cc);--line:light-dark(#d5dcee,#2c3757);
 --pri:#1b45b4;--pri2:light-dark(#1b45b4,#94b2ff);--red:light-dark(#c91f36,#ff8391);
